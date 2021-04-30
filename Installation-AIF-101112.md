@@ -4,4 +4,4 @@
 * Adm******1
 
 ## Configuration PC
-* Renommer **AIF-101112**
+* Renommé **AIF-101112**
