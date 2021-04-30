@@ -6,4 +6,4 @@
 ## Configuration PC
 * Renommé **AIF-101112**
 
-_L'installation à été réaliser avec la Clé USB de fabrice_
+_L'installation à été réaliser avec la Clé USB de Fabrice. Nous lui déclinons toute responsabilité en cas de mauvais fonctionnement_
