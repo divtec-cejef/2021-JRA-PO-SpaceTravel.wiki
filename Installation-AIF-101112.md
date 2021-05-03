@@ -5,5 +5,8 @@
 
 ## Configuration PC
 * Renommé **AIF-101112**
-
-_L'installation à été réaliser avec la Clé USB de Fabrice. Nous lui déclinons toute responsabilité en cas de mauvais fonctionnement_
+* Ajout du PC dans le domaine pour l'accès au réseau
+* Mise à jour Windows
+* Mise à jour des Drivers
+* Installation de Blender
+* Installation de Unreal Engine
