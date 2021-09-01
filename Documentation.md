@@ -1,4 +1,10 @@
-# Liste matériel
+# Compte EpicGames
+* mail : aif.divtec@gmail.com
+* mdp  : Adm*****1
+***
+
+# Matériel
+## Liste
 * 1x [AIF-101112] PC Médion
 * 1x [AIF-TEST02] PC Thermaltake
 * 1x [AIF-101164] NUC 10th Gen.
@@ -6,29 +12,23 @@
 * 1x [AIF-10XXXX] Casque VR HTC Vive
 * 1x [AIF-101269] Joystick Logitech X52 Professional Hotas
 
-# PC & NUC
-## Utilisateur
-* Admin
-* Adm******1
+## PC & NUC
+## Comptes
+* User : Admin
+* Mdp  : Adm*****1
 
-## Configuration PC
-* Renommé **AIF-101112**
+## Configuration
+* Renommé selon étiquette correspondante au PC [AIF-10XXXX]
 * Mise à jour Windows
 * Mise à jour des Drivers
 * Installation de Blender
 * Installation de Unreal Engine 4.25
 * Installation de Unreal Engine 4.25 Editor (Source code)
-
 ***
 
-# PC AIF-101112
-## Server dédié
-* Modélisation de la mise en place du serveur dédié : [Modélisation Server Dédié](https://lucid.app/lucidchart/invitations/accept/inv_1ea3d6d7-8c58-414c-9e71-bb04603b55ef?viewport_loc=-327%2C-121%2C2922%2C1441%2CzICextJF9W~u)
-
 # Joystick Logitech X52
-[Documentation](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/tree/main/Documentation%20Logitech%20x52%20Pro)
 ## Plugin
-* Ajout du plugin **_Controlysis_** sur le projet depuis Epic Games
+* Ajout du plugin **_Controlysis_** sur le projet depuis Epic Games avec le compte de l'école
 
 ## Mapping
 ### Poll Axis
@@ -59,3 +59,7 @@
 
 ### Poll Hat
 * Hat 0 : Joystick Cone
+
+
+## Server dédié
+* Modélisation de la mise en place du serveur dédié : [Modélisation Server Dédié](https://lucid.app/lucidchart/invitations/accept/inv_1ea3d6d7-8c58-414c-9e71-bb04603b55ef?viewport_loc=-327%2C-121%2C2922%2C1441%2CzICextJF9W~u)
