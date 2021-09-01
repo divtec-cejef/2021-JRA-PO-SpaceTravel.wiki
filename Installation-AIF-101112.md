@@ -5,11 +5,11 @@
 
 ## Configuration PC
 * Renommé **AIF-101112**
-* Ajout du PC dans le domaine pour l'accès au réseau
 * Mise à jour Windows
 * Mise à jour des Drivers
 * Installation de Blender
-* Installation de Unreal Engine
+* Installation de Unreal Engine 4.25
+* Installation de Unreal Engine 4.25 
 
 ## Server dédié
 
