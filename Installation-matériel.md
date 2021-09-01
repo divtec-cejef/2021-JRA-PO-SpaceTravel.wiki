@@ -24,7 +24,7 @@
 * Modélisation de la mise en place du serveur dédié : [Modélisation Server Dédié](https://lucid.app/lucidchart/invitations/accept/inv_1ea3d6d7-8c58-414c-9e71-bb04603b55ef?viewport_loc=-327%2C-121%2C2922%2C1441%2CzICextJF9W~u)
 
 # Joystick Logitech X52
-Documentation
+[Documentation](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/tree/main/Documentation%20Logitech%20x52%20Pro)
 ## Plugin
 * Ajout du plugin **_Controlysis_** sur le projet depuis Epic Games
 
