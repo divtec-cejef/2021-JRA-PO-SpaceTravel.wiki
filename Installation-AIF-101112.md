@@ -1,6 +1,6 @@
 # Installation AIF-101112
 ## Utilisateur
-* AdminST
+* Admin
 * Adm******1
 
 ## Configuration PC
@@ -9,7 +9,7 @@
 * Mise à jour des Drivers
 * Installation de Blender
 * Installation de Unreal Engine 4.25
-* Installation de Unreal Engine 4.25 
+* Installation de Unreal Engine 4.25 Editor (Source code)
 
 ## Server dédié
 
