@@ -28,7 +28,7 @@
 
 # Joystick Logitech X52
 ## DLL
-* Télécharger et installer _SDL2.dll_ pour le fonctionnement du joystick.
+* Télécharger et installer [SDL2.dll](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/main/Documentation%20Logitech%20x52%20Pro/SDL2.dll) pour le fonctionnement du joystick.
 * Déposez-le dans le dossier _system32_ de préférence.
 
 ## Plugin
