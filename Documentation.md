@@ -34,8 +34,9 @@
 ## Plugin
 * Ajout du plugin **_Controlysis_** sur le projet depuis Epic Games avec le compte de l'école
 
-[Documentation _Github_](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/tree/main/Documentation%20Logitech%20x52%20Pro)
-[Documentation _Online_](https://chengae.divtec.me/Controlysis-Manual/)
+## Documentation
+* [Documentation _Github_](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/tree/main/Documentation%20Logitech%20x52%20Pro)
+* [Documentation _Online_](https://chengae.divtec.me/Controlysis-Manual/)
 
 ## Mapping
 ### Poll Axis
