@@ -27,6 +27,10 @@
 ***
 
 # Joystick Logitech X52
+## DLL
+* Télécharger et installer _SDL2.dll_ pour le fonctionnement du joystick.
+* Déposez-le dans le dossier _system32_ de préférence.
+
 ## Plugin
 * Ajout du plugin **_Controlysis_** sur le projet depuis Epic Games avec le compte de l'école
 
