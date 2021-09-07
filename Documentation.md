@@ -4,6 +4,8 @@
 * mdp  : Adm*****1
 
 ## Viveport (Casque VR _HTC VIVE_)
+* mail : aif.divtec@gmail.com
+* mdp  : Adm*****1
 ***
 
 # Matériel
