@@ -10,3 +10,10 @@
 > * No Starter Content
 * Choisir l'emplacement & le nom du projet voulu
 * Cliquer **Create Project**
+* Ajout de Steam VR :
+> * Aller dans l'onglet **Edit**
+> * Cliquer sur **Plugins**
+> * Sélectionner **Built-in** dans la liste à gauche
+> * Rechercher **Steam VR**
+> * Cocher la case **Enabled**
+> * Redémarrer le projet
