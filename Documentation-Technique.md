@@ -6,7 +6,9 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 * Un PC performant compatible avec la Réalité Virtuel (Entrée HDMI indispensable pour l'utilisation du casque VR).
 * Un casque VR HTC Vive
 * Un contrôleur Logitech X52
-* Un écran et une TV ou un Beamer pour le retour de la VR.
+* Un écran pour la saisie du nom des joueurs et le lancement de la partie
+* Un Beamer ou une TV pour le retour d'écran pour le public
+* Un amplificateur (pour le son)
 
 ## Logiciel
 * Steam
@@ -26,4 +28,14 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 1. Brancher le casque VR au PC (USB & HDMI) et a une prise électrique
 2. Brancher les stations de détection du casque VR à une prise électrique
 3. Ouvrez Steam VR
-4. Calibrer le casque a l'aide de Steam VR
+4. Calibrer le casque VR à l'aide de Steam VR
+
+## Amplificateur
+1. Brancher les hauts parleurs du beamer à l'ampli (Analogue Aux)
+2. Brancher le câble de sortie à l'ampli (Analogue Aux)
+3. Brancher le câble de sortie à l'ampli (Jack)
+4. Brancher l'ampli à une prise électrique
+
+## Lancement du jeu.
+1. Lancer l'exécutable
+2. Essayer de jouer une partie afin de vérifier que tout fonctionne correctement
