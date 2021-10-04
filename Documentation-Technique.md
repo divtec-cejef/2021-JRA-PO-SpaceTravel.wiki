@@ -3,12 +3,13 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 
 # Prérequis
 ## Matériel
-* Un PC performant compatible avec la Réalité Virtuel (Entrée HDMI indispensable pour l'utilisation du casque VR).
-* Un casque VR HTC Vive
-* Un contrôleur Logitech X52
-* Un écran pour la saisie du nom des joueurs et le lancement de la partie
-* Un Beamer ou une TV pour le retour d'écran pour le public
-* Un amplificateur (pour le son)
+* PC performant compatible avec la Réalité Virtuel (Entrée HDMI indispensable pour l'utilisation du casque VR).
+* Écran (pour la saisie du nom des joueurs et le lancement de la partie)
+* Clavier & Souris
+* Casque VR HTC Vive
+* Contrôleur Logitech X52
+* Beamer ou une TV (pour le retour d'écran pour le public)
+* Amplificateur (pour le son)
 
 ## Logiciel
 * Steam
