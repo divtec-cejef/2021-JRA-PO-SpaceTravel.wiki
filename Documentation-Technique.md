@@ -19,10 +19,11 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 * Brancher un clavier et une souris
 
 ## Contrôleur X52
-* Brancher le contrôleur au PC (USB)
-* Vérifier que l'écran du contrôleur sois allumé en vert (sinon il sera mal connecter)
+1. Brancher le contrôleur au PC (USB)
+2. Vérifier que l'écran du contrôleur sois allumé en vert (sinon il sera mal connecter)
 
 ## Casque VR HTC Vive
-* Brancher le casque VR au PC (USB & HDMI) et a une prise électrique
-* Brancher les stations à une prise électrique
-* 
+1. Brancher le casque VR au PC (USB & HDMI) et a une prise électrique
+2. Brancher les stations de détection du casque VR à une prise électrique
+3. Ouvrez Steam VR
+4. Calibrer le casque a l'aide de Steam VR
