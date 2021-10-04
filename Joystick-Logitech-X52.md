@@ -6,17 +6,18 @@ Le joystick Logitech X52 Professional HOTAS est un périphérique USB conçu pou
 * Joystick X52
 
 # Ajout du plugin dans le moteur
-* Ouvrir **Epic Games Launcher**
-* Aller dans **Unreal Engine**
-* Aller dans **Bibliothèque**
-* Chercher **Controlysis**
-* Cliquer **Installer dans le moteur**
+1. Ouvrir **Epic Games Launcher**
+2. Aller dans **Unreal Engine**
+3. Aller dans **Bibliothèque**
+4. Chercher **Controlysis**
+5. Cliquer **Installer dans le moteur**
 
-# Création du projet UE4
-* Ouvrir **Unreal Engine 4.25**
-* Sélectionner **Games** puis **Next**
-* Sélectionner **Blank** puis **Next**
-* Sélectionner les options suivantes :
+# Création du projet UE4 utilisant le Joystick
+## Créer un nouveau projet Unreal Engine
+1. Ouvrir **Unreal Engine 4.25**
+2. Sélectionner **Games** puis **Next**
+3. Sélectionner **Blank** puis **Next**
+4. Sélectionner les options suivantes :
 > * Blueprint
 > * Maximum Quality
 > * Raytracing Disable
@@ -25,3 +26,5 @@ Le joystick Logitech X52 Professional HOTAS est un périphérique USB conçu pou
 * Choisir l'emplacement & le nom du projet voulu
 * Cliquer **Create Project**
 
+## Créer un pion
+* C
