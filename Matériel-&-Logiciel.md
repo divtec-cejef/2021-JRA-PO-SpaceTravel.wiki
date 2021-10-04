@@ -1,36 +1,22 @@
-# Prérequis
-## Matériel
+# Matériel
 * 1x [AIF-101112] PC Médion
 * 1x [AIF-TEST02] PC Thermaltake
 * 1x [AIF-10XXXX] Casque VR HTC Vive
 * 1x [AIF-101269] Joystick Logitech X52 Professional HOTAS
 
-## Logiciel
-### [Viveport (Casque VR _HTC VIVE_)](https://dl.vive.com/oobe/VIVEPORT/ViveportSetup.exe)
+# Logiciel
+## [Viveport (Casque VR _HTC VIVE_)](https://dl.vive.com/oobe/VIVEPORT/ViveportSetup.exe)
 * mail : aif.divtec@gmail.com
 * mdp  : Adm*****1
-### [Logitech X52 Professional HOTAS](https://download01.logi.com/web/ftp/pub/techsupport/simulation/X52_Professional_HOTAS_x64_8_0_213_0.exe)
-### [Epic Games](https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi)
+## [Logitech X52 Professional HOTAS](https://download01.logi.com/web/ftp/pub/techsupport/simulation/X52_Professional_HOTAS_x64_8_0_213_0.exe)
+## [Epic Games](https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/installer/download/EpicGamesLauncherInstaller.msi)
 * mail : aif.divtec@gmail.com
 * mdp  : Adm*****1
-### Unreal Engine 4.25 (Depuis Epic Games)
-### Steam
+## Unreal Engine 4.25 (Depuis Epic Games)
+## [Steam](https://store.steampowered.com/about/?snr=1_4_4__global-header)
 * usr : AIF_Divtec
 * mdp  : Adm*****1
-### Steam VR (Depuis Steam)
-***
-
-# Installation
-## Comptes PC
-* User : Admin
-* Mdp  : Adm*****1
-
-## Configuration
-* Renommé selon étiquette correspondante au PC [AIF-10XXXX]
-* Mise à jour Windows
-* Mise à jour des Drivers
-* Installation de Epic Games
-* Installation de Unreal Engine 4.25
+## Steam VR (Depuis Steam)
 ***
 
 # Joystick Logitech X52
@@ -74,7 +60,3 @@
 
 ### Poll Hat
 * Hat 0 : Joystick Cone
-***
-
-# Server dédié
-* Modélisation de la mise en place du serveur dédié : [Modélisation Server Dédié](https://lucid.app/lucidchart/invitations/accept/inv_1ea3d6d7-8c58-414c-9e71-bb04603b55ef?viewport_loc=-327%2C-121%2C2922%2C1441%2CzICextJF9W~u)
