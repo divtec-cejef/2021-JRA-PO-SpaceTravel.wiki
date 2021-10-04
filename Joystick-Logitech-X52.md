@@ -23,8 +23,8 @@ Le joystick Logitech X52 Professional HOTAS est un périphérique USB conçu pou
 > * Raytracing Disable
 > * Desktop / Console
 > * No Starter Content
-* Choisir l'emplacement & le nom du projet voulu
-* Cliquer **Create Project**
+5. Choisir l'emplacement & le nom du projet voulu
+6. Cliquer **Create Project**
 
 ## Créer un pion
 * C
