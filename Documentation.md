@@ -1,12 +1,3 @@
-# Comptes
-## EpicGames
-
-
-## Viveport (Casque VR _HTC VIVE_)
-* mail : aif.divtec@gmail.com
-* mdp  : Adm*****1
-***
-
 # Prérequis
 ## Matériel
 * 1x [AIF-101112] PC Médion
@@ -24,14 +15,13 @@
 * mdp  : Adm*****1
 ### Unreal Engine 4.25 (Depuis Epic Games)
 ### Steam
-* mail : aif.divtec@gmail.com
+* usr : AIF_Divtec
 * mdp  : Adm*****1
 ### Steam VR (Depuis Steam)
+***
 
-
-
-## PC
-## Comptes
+# Installation
+## Comptes PC
 * User : Admin
 * Mdp  : Adm*****1
 
@@ -39,15 +29,14 @@
 * Renommé selon étiquette correspondante au PC [AIF-10XXXX]
 * Mise à jour Windows
 * Mise à jour des Drivers
-* Installation de Blender
+* Installation de Epic Games
 * Installation de Unreal Engine 4.25
-* Installation de Unreal Engine 4.25 Editor (Source code)
 ***
 
 # Joystick Logitech X52
 ## DLL
-* Télécharger et installer [SDL2.dll](https://fr.dll-files.com/sdl2.dll.html) pour le fonctionnement du joystick.
-* Déposez-le dans le dossier _system32_ de préférence.
+* Télécharger et installer [SDL2.dll](https://fr.dll-files.com/sdl2.dll.html) pour le fonctionnement du joystick. (Aussi disponible dans les fichiers du github dans Documentation Logitech x52 Pro).
+* Déposez-le dans le dossier _C:\Windows\System32_ de préférence.
 
 ## Plugin
 * Ajout du plugin **_Controlysis_** sur le projet depuis Epic Games avec le compte de l'école
