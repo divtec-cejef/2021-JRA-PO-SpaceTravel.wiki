@@ -37,6 +37,6 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 3. Brancher le câble de sortie à l'ampli (Jack)
 4. Brancher l'ampli à une prise électrique
 
-## Lancement du jeu.
+## Lancement du jeu
 1. Lancer l'exécutable
 2. Essayer de jouer une partie afin de vérifier que tout fonctionne correctement
