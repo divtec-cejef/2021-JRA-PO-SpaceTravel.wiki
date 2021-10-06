@@ -1,6 +1,7 @@
 # Introduction
 Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 
+
 # Prérequis
 ## Matériel
 * PC performant compatible avec la Réalité Virtuel (Entrée HDMI indispensable pour l'utilisation du casque VR).
@@ -12,9 +13,11 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 * Amplificateur (pour le son)
 
 ## Logiciel
-* Steam
+* [Steam](https://store.steampowered.com/about/?snr=1_4_4__global-header)
 * Steam VR
+* [Logitech X52 Professional HOTAS](https://download01.logi.com/web/ftp/pub/techsupport/simulation/X52_Professional_HOTAS_x64_8_0_213_0.exe)
 * L'[exécutable](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/releases/tag/1.0.0) du jeu Space Travel
+
 
 # Mise en place
 ## Moniteurs & Clavier/Souris
@@ -22,10 +25,15 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 * Brancher un clavier et une souris
 
 ## Contrôleur X52
-1. Brancher le contrôleur au PC (USB)
-2. Vérifier que l'écran du contrôleur sois allumé en vert (sinon il sera mal connecter)
+1. Télécharger et installer [Logitech X52 Professional HOTAS](https://download01.logi.com/web/ftp/pub/techsupport/simulation/X52_Professional_HOTAS_x64_8_0_213_0.exe)
+2. Télécharger et installer [SDL2.dll](https://fr.dll-files.com/sdl2.dll.html) pour le fonctionnement du joystick. (Aussi disponible dans les fichiers du github dans Documentation Logitech x52 Pro)
+3. Déposez le fichier SDL2.dll dans le dossier _C:\Windows\System32_
+4. Brancher le contrôleur au PC (USB)
+5. Vérifier que l'écran du contrôleur sois allumé en vert bien lumineux et non en gris (sinon il sera mal connecter)
 
 ## Casque VR HTC Vive
+1. Télécharger et installer [Steam](https://store.steampowered.com/about/?snr=1_4_4__global-header)
+2. Installer Steam VR depuis Steam
 1. Brancher le casque VR au PC (USB & HDMI) et a une prise électrique
 2. Brancher les stations de détection du casque VR à une prise électrique
 3. Ouvrez Steam VR
@@ -38,5 +46,5 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 4. Brancher l'ampli à une prise électrique
 
 ## Lancement du jeu
-1. Lancer l'exécutable
+1. Lancer l'[exécutable](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/releases/tag/1.0.0)
 2. Essayer de jouer une partie afin de vérifier que tout fonctionne correctement
