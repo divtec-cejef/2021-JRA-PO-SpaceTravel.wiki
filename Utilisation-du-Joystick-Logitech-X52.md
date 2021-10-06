@@ -83,13 +83,13 @@ Télécharger le logiciel [X52 Professional H.O.T.A.S](https://download01.logi.c
 **Vérifier que les deux event custom qui on été copier aient bien **l'input AxisForward en Float**
 17. Ajouter le blueprint suivant
 > * Pour l'event **Controlysis Forward**
-> * ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/09-Pawn_Forward.png)
+> ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/09-Pawn_Forward.png)
 
 > * Pour l'event **Controlysis Up / Down**
-> * ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/10-Pawn_UpDown.png)
+> ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/10-Pawn_UpDown.png)
 
 > * Pour l'event **Controlysis Right / Left**
-> * ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/11-Pawn_RightLeft.png)
+> ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/11-Pawn_RightLeft.png)
 
 18. Ajouter le blueprint suivant à la suite de l'**Event Tick**
 * ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/13-Pawn_ControlysisController.png)
