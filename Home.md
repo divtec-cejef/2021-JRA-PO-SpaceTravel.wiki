@@ -14,6 +14,8 @@ Le but du jeu est de traverser un champ d'astéroïdes à l'aide d'un vaisseau s
 
 
 # Liens
+* [Comptes](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/wiki/Comptes) : Liste des comptes à utiliser pour avoir les plugins.
+
 * [Documentation Technique](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/wiki/Documentation-Technique) : Pour reproduire le stand simplement avec l'Exécutable et le matériel.
 
 * [Utilisation du joystick Logitech X52](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/wiki/Documentation-Technique) : Prérequis pour utiliser le joystick & code de base pour déplacer un objet dans Unreal Engine.
