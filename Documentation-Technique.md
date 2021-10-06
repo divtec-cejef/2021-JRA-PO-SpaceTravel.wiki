@@ -14,7 +14,7 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 ## Logiciel
 * Steam
 * Steam VR
-* L'exécutable du jeu Space Travel
+* L'[exécutable](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/releases/tag/1.0.0) du jeu Space Travel
 
 # Mise en place
 ## Moniteurs & Clavier/Souris
