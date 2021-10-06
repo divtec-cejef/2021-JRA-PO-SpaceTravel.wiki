@@ -61,6 +61,7 @@ Télécharger le logiciel [X52 Professional H.O.T.A.S](https://download01.logi.c
 9. Ajouter la suite du blueprint suivant
 * ![Ajout BluePrint Initialisation Controlysis](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/3d9e3bb82523c511b8b628d80578c78572d6cd67/images/06-Pawn_ControlysisSetup.png)
 > Les blocs suivants sont simplement des comparateurs plus petits ou plus grand que l'on peut trouver simplement en tirant le connecteurs de la valeur a comparer et de rechercher par le signe voulu
+> Les blocs "Sets" sont des variables que l'ont initialise.
 10. Créer les variables suivantes (en bas à gauche appuyer sur le "+")
 > Pour changer la valeur des variables il faut obligatoirement compiler après la création
 > * ForwardSpeed (Type : Float / Valeur : 0)
