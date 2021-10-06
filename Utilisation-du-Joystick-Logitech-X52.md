@@ -71,7 +71,7 @@ Télécharger le logiciel [X52 Professional H.O.T.A.S](https://download01.logi.c
 11. Ajouter le bloc **Event Tick**
 12. Ajouter la suite du blueprint suivant
 * ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/07-Pawn_Location_Rotation.png)
-> Les blocs "x" sont des multiplications
+> Les blocs "x" sont des multiplications il faut donc écrire le signe "* float" pour poser ces blocs 
 13. Ajouter un bloc **Add Custom Event** et nommer le **Controlysis Forward**
 > Dans les détails de l'event à droite :
 > 1. Ajouter un **Input** et nommer le **AxisValue**
@@ -84,11 +84,13 @@ Télécharger le logiciel [X52 Professional H.O.T.A.S](https://download01.logi.c
 17. Ajouter le blueprint suivant
 > * Pour l'event **Controlysis Forward**
 > * ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/09-Pawn_Forward.png)
-> * Les blocs x sont des multiplications & les blocs + sont des additions
+
 > * Pour l'event **Controlysis Up / Down**
 > * ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/10-Pawn_UpDown.png)
+
 > * Pour l'event **Controlysis Right / Left**
 > * ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/11-Pawn_RightLeft.png)
+
 18. Ajouter le blueprint suivant à la suite de l'**Event Tick**
 * ![](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/d83b2677eab285ac1eee4c297074c3ed83f04f53/images/13-Pawn_ControlysisController.png)
 19. Aller dans l'onglet **ViewPort**
