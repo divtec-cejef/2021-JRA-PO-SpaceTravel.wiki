@@ -4,7 +4,7 @@ Notre jeu à été développé à l'aide du moteur de jeu Unreal Engine. Il util
 
 # Jeu
 ## Joystick + Manche de gaz
-A l'aide du joaystick et du manche de gaz, pilotez le vaisseau pour pouvoir traverser le champ d'astéroïde en passant dans les anneaux, et grâce aux gâchettes qui se trouvent sur le joystick, tirez et détruisez les astéroïdes qui vous feront obstacles.
+A l'aide du joystick et du manche de gaz, pilotez le vaisseau pour pouvoir traverser le champ d'astéroïde en passant dans les anneaux, et grâce aux gâchettes qui se trouvent sur le joystick, tirez et détruisez les astéroïdes qui vous feront obstacles.
 
 ## Réalité virtuel
 Grâce au casque de réalité virtuel vous serez en complète immersion dans le cockpit du vaisseau.
