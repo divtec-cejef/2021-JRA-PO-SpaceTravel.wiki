@@ -39,7 +39,7 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 3. Ouvrez Steam VR
 4. Calibrer le casque si Steam ne vous l'a pas déjà demandé
 5. Depuis Steam VR, déplier le menu déroulant (les 3 barres)
-6. cliquer sur **Configuration de la pièce** puis un assistant va s'ouvrir pour calibrer le casque
+6. Cliquer sur **Configuration de la pièce** puis un assistant va s'ouvrir pour calibrer le casque
 
 ## Amplificateur
 1. Brancher les hauts parleurs du beamer à l'ampli (Analogue Aux)
