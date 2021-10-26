@@ -60,3 +60,5 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 8. Le champ de vision réagie en fonction de la position du Casque VR
 9. Le vaisseau reviens en arrière lorsqu'on dépasse un anneau sans passer à l'intérieur
 10. La partie se termine une fois les 8 anneaux franchi ou à 5 minutes par manque de carburant
+11. Une fois la partie terminer une cinématique apparaît
+12. Une fois la cinématique terminé, le jeux se remet sur l'écran d'accueil avec le tableau des scores
