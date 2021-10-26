@@ -37,7 +37,9 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 1. Brancher le casque VR au PC (USB & HDMI) et a une prise électrique
 2. Brancher les stations de détection du casque VR à une prise électrique
 3. Ouvrez Steam VR
-4. Calibrer le casque VR à l'aide de Steam VR
+4. Calibrer le casque si Steam ne vous l'a pas déjà demandé
+5. Depuis Steam VR, déplier le menu déroulant (les 3 barres)
+6. cliquer sur **Configuration de la pièce** puis un assistant va s'ouvrir pour calibrer le casque
 
 ## Amplificateur
 1. Brancher les hauts parleurs du beamer à l'ampli (Analogue Aux)
