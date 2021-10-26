@@ -44,6 +44,19 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 2. Brancher l'ampli (Analogue AUX) à la sortie audio de l'ordinateur (Port minijack vert)
 3. Brancher l'ampli à une prise électrique
 
-## Lancement du jeu
-1. Lancer l'exécutable [SpaceTravel.exe](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/releases/tag/1.0.0)
-2. Essayer de jouer une partie afin de vérifier que tout fonctionne correctement
+## Lancement du jeu & Vérification
+### Lancement du jeu
+1. Lancer l'exécutable [SpaceTravel](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/releases/tag/1.0.0)
+2. Entrer un nom de joueur puis cliquer sur jouer
+
+### Vérification
+1. Un vaisseau (avec vue intérieur) apparaît
+2. Une cinématique apparaît (Effets bleu de super vitesse)
+3. Un champ d'astéroïde se trouve devant le vaisseau
+4. Le vaisseau avance lorsque l'on pousse le manche des gaz vers l'avant (Joystick X52)
+5. Le vaisseau tourne à droite & à gauche lorsque l'on pousse le joystick à droite ou à gauche (Joystick X52)
+6. Le vaisseau va contre le haut et le bas lorsque l'on pousse le joystick en haut ou en bas (Joystick X52)
+7. Le vaisseau tir des lasers lorsque l'on appuie sur la gâchette(derrière en haut) du joystick (Joystick X52)
+8. Le champ de vision réagie en fonction de la position du Casque VR
+9. Le vaisseau reviens en arrière lorsqu'on dépasse un anneau sans passer à l'intérieur
+10. La partie se termine une fois les 8 anneaux franchi ou à 5 minutes par manque de carburant
