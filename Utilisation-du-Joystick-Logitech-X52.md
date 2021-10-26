@@ -47,7 +47,7 @@ Télécharger le logiciel [X52 Professional H.O.T.A.S](https://download01.logi.c
 **Pour chaque ajout de bloc dans le Blueprint, il faut faire un clique droit dans le graph ou de tirer le connecteur blanc du bloc précédent et chercher le bloc voulu**
 1. Faire un clique droit dans content
 2. Choisir **Blueprint Class**
-* ![Création d'un pion #1]https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/3d9e3bb82523c511b8b628d80578c78572d6cd67/images/01-Pawn_Create.png)
+* ![Création d'un pion #1](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/3d9e3bb82523c511b8b628d80578c78572d6cd67/images/01-Pawn_Create.png)
 3. Choisir **Pawn**
 * ![Création d'un pion #2](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/blob/3d9e3bb82523c511b8b628d80578c78572d6cd67/images/02-Pawn_Create.png)
 4. Nommer le pion **BP_Cube**
