@@ -41,10 +41,9 @@ Dans cette documentation sera expliquer comment utiliser le jeu Space Travel.
 
 ## Amplificateur
 1. Brancher les hauts parleurs du beamer à l'ampli (Analogue Aux)
-2. Brancher le câble de sortie à l'ampli (Analogue Aux)
-3. Brancher le câble de sortie à l'ampli (Jack)
-4. Brancher l'ampli à une prise électrique
+2. Brancher l'ampli (Analogue AUX) à la sortie audio de l'ordinateur (Port minijack vert)
+3. Brancher l'ampli à une prise électrique
 
 ## Lancement du jeu
-1. Lancer l'[exécutable](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/releases/tag/1.0.0)
+1. Lancer l'exécutable [SpaceTravel.exe](https://github.com/divtec-cejef/2021-JRA-PO-SpaceTravel/releases/tag/1.0.0)
 2. Essayer de jouer une partie afin de vérifier que tout fonctionne correctement
